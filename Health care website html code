@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Website</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: green;
+            color: white;
+            padding: 20px;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        .box {
+            background-color: white;
+            margin: 20px;
+            padding: 15px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Healthcare Center</h1>
+
+    <h2>Welcome to Our Hospital</h2>
+    <p>We care for your health and provide good treatment.</p>
+
+    <div class="box">
+        <h2>Our Services</h2>
+        <p>1. General Checkup</p>
+        <p>2. Heart Checkup</p>
+        <p>3. Medical Treatment</p>
+        <p>4. Pharmacy</p>
+    </div>
+
+    <div class="box">
+        <h2>Our Doctors</h2>
+        <p>Dr. Ravi - General Physician</p>
+        <p>Dr. Kumar - Heart Specialist</p>
+    </div>
+
+    <div class="box">
+        <h2>Book Appointment</h2>
+
+        <input type="text" placeholder="Enter Your Name">
+        <br><br>
+
+        <input type="text" placeholder="Enter Phone Number">
+        <br><br>
+
+        <button onclick="alert('Appointment Booked!')">
+            Book Now
+        </button>
+    </div>
+
+    <div class="box">
+        <h2>Contact Us</h2>
+        <p>Email: healthcare@gmail.com</p>
+        <p>Phone: 9876543210</p>
+    </div>
+
+</body>
+</html>
